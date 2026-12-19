@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Amaldev and Swathisha//Reception//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:amaldev-swathisha-reception-20270201@example.com
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Asia/Kolkata:20270201T170000
+DTEND;TZID=Asia/Kolkata:20270201T203000
+SUMMARY:Wedding Reception — Amaldev & Swathisha
+LOCATION:E K Nayanar Academy, Near Baby Beach, Kannur
+DESCRIPTION:Join us for the wedding reception of Amaldev and Swathisha.
+END:VEVENT
+END:VCALENDAR
